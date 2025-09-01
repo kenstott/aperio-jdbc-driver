@@ -1,0 +1,30 @@
+Aperio JDBC Driver
+Copyright 2024 Ken Stott
+
+This product includes software developed by Ken Stott Components.
+
+This software contains the following third-party dependencies:
+
+Apache Calcite
+Copyright 2012-2024 The Apache Software Foundation
+Licensed under the Apache License, Version 2.0
+
+Apache Calcite Avatica
+Copyright 2012-2024 The Apache Software Foundation  
+Licensed under the Apache License, Version 2.0
+
+Jackson JSON processor
+Copyright 2007- Tatu Saloranta, tatu.saloranta@iki.fi
+Licensed under the Apache License, Version 2.0
+
+Google Guava
+Copyright (C) 2007 The Guava Authors
+Licensed under the Apache License, Version 2.0
+
+SLF4J API Module
+Copyright (c) 2004-2017 QOS.ch
+Licensed under the MIT License
+
+Logback
+Copyright (C) 1999-2015, QOS.ch
+Licensed under the GNU Lesser General Public License, version 2.1
